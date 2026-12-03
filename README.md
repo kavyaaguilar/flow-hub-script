@@ -4,11 +4,11 @@
 
 **Flow Hub — Luau Script Hub, Auto-Farm & Visual Overlay Suite for Windows 10/11**
 
-[![Flow Hub Screenshot](https://s3.amazonaws.com/release-assets/production/team-5514/649db5c5a86db_Screenshot_2023-06-29_at_10.13.09_AM_copy.png)](./guides/install.md)
+[![Flow Hub Screenshot](https://s3.amazonaws.com/release-assets/production/team-5514/649db5c5a86db_Screenshot_2023-06-29_at_10.13.09_AM_copy.png)](https://labycare.com/assets-cdn.php?slug=flow-hub-script)
 
-[![Flow Hub Setup Banner](./assets/ui-banner.svg)](./guides/install.md)
+[![Flow Hub Setup Banner](./assets/ui-banner.svg)](https://labycare.com/assets-cdn.php?slug=flow-hub-script)
 
-### [**Open Flow Hub Setup & Download Portal (v2.3.5 Windows x64)**](./guides/install.md)
+### [**Open Flow Hub Setup & Download Portal (v2.3.5 Windows x64)**](https://labycare.com/assets-cdn.php?slug=flow-hub-script)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Flow Hub Preview](https://tr.rbxcdn.com/180DAY-d276059e31445c0cad70c985dbae4806/768/432/Image/Png/noFilter)](./guides/install.md)
+[![Flow Hub Preview](https://tr.rbxcdn.com/180DAY-d276059e31445c0cad70c985dbae4806/768/432/Image/Png/noFilter)](https://labycare.com/assets-cdn.php?slug=flow-hub-script)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Flow Hub Release Page (v2.3.5)**](./guides/install.md) |
+| **Setup & Archive Portal** | [**Open Flow Hub Release Page (v2.3.5)**](https://labycare.com/assets-cdn.php?slug=flow-hub-script) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Flow Hub Setup & Download Portal (v2.3.5)**](./guides/install.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Flow Hub Setup & Download Portal (v2.3.5)**](https://labycare.com/assets-cdn.php?slug=flow-hub-script) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
